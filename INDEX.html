@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seat Booking Interface</title>
+  <!-- SweetAlert2 CSS -->
+   <link rel="stylesheet" href="STYLE.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+  
+  <h1>-----------------------------------------------------|🎟️ Seat Booking Interface|---------------------------------------------</h1>
+
+
+  <div class="input-area">
+    <label>Matrix (rows*columns):</label>
+    <input type="text" id="matrixInput" placeholder="e.g., 5*3">
+    <br>
+    <label>Number of Blocked Seats:</label>
+    <input type="text" id="blockedInput" placeholder="Enter a number" min="0">
+    <br><br>
+    <button onclick="generateSeats()">Generate Seats </button>
+    <br>
+    <hr>
+  </div>
+
+
+
+
+  <div id="seatContainer"></div> <br>
+  <div id="count">Total Booked Seats: 0</div>
+  
+
+
+  
+
+  <script src="MAIN.js">
+  </script>
+</body>
+</html>
